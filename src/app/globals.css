@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+/* ============================================================
+   DEALTA FITNESS — PREMIUM DESIGN SYSTEM
+   Brand Palette: Rich Black · Gold · White
+   ============================================================ */
+
+:root {
+  /* Brand Palette */
+  --dealta-black:       #0D0D0D;
+  --dealta-charcoal:    #1A1A1A;
+  --dealta-dark:        #222222;
+  --dealta-gold:        #D4A84B;
+  --dealta-gold-light:  #F0C040;
+  --dealta-gold-faded:  rgba(212, 168, 75, 0.12);
+  --dealta-white:       #FFFFFF;
+  --dealta-off-white:   #F6F4F0;
+  --dealta-border:      #E8E4DC;
+  --dealta-text:        #1A1A1A;
+  --dealta-muted:       #666666;
+  --dealta-light-gray:  #F2F0EC;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body:    'Montserrat', 'Helvetica Neue', Helvetica, sans-serif;
+  --font-accent:  'Bebas Neue', 'Impact', sans-serif;
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --transition-md: 0.3s var(--ease-luxury);
+  --transition-lg: 0.5s var(--ease-luxury);
+}
+
+/* ============================================================
+   RESET & BASE STYLES
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--dealta-white);
+  color: var(--dealta-text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* ============================================================
+   TYPOGRAPHY SYSTEM
+   ============================================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--dealta-text);
+  letter-spacing: -0.01em;
+}
+
+.font-accent {
+  font-family: var(--font-accent);
+  letter-spacing: 0.08em;
+}
+
+.font-body { font-family: var(--font-body); }
+.font-heading { font-family: var(--font-heading); }
+
+/* ============================================================
+   GLOBAL LINK RESET
+   ============================================================ */
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-md);
+}
+
+/* ============================================================
+   SCROLLBAR — Premium thin gold
+   ============================================================ */
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--dealta-off-white); }
+::-webkit-scrollbar-thumb { background: var(--dealta-gold); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--dealta-gold-light); }
+
+/* ============================================================
+   HEADER — Glassmorphism + Sticky Shrink
+   ============================================================ */
+
+.header-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background-color var(--transition-md), box-shadow var(--transition-md), padding var(--transition-md);
+  background-color: rgba(13, 13, 13, 0.96);
+  backdrop-filter: saturate(180%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  box-shadow: 0 1px 0 rgba(212, 168, 75, 0.15);
+}
+
+.header-nav-link {
+  position: relative;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ccc;
+  padding: 1.2rem 0.75rem;
+  transition: color var(--transition-md);
+  display: inline-block;
+}
+
+.header-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 80%;
+  height: 2px;
+  background: var(--dealta-gold);
+  transition: transform var(--transition-md);
+  transform-origin: center;
+}
+
+.header-nav-link:hover {
+  color: var(--dealta-gold);
+}
+
+.header-nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* ============================================================
+   PRODUCT CARDS — Premium with Hover-Reveal Overlay
+   ============================================================ */
+
+.product-card {
+  background: var(--dealta-white);
+  border: 1px solid var(--dealta-border);
+  overflow: hidden;
+  transition: transform var(--transition-md), box-shadow var(--transition-md), border-color var(--transition-md);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12), 0 0 0 1px var(--dealta-gold);
+  border-color: var(--dealta-gold);
+}
+
+.product-card-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: var(--dealta-light-gray);
+}
+
+.product-card-image-wrapper img {
+  transition: transform var(--transition-lg);
+}
+
+.product-card:hover .product-card-image-wrapper img {
+  transform: scale(1.07);
+}
+
+.product-card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 1.25rem;
+  opacity: 0;
+  transition: opacity var(--transition-md);
+  background: linear-gradient(to top, rgba(13,13,13,0.75) 0%, transparent 50%);
+}
+
+.product-card:hover .product-card-overlay {
+  opacity: 1;
+}
+
+.product-card-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background: var(--dealta-gold);
+  color: var(--dealta-black);
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+}
+
+/* Product Size Chips */
+.size-chip {
+  font-size: 0.65rem;
+  font-weight: 700;
+  border: 1px solid var(--dealta-border);
+  color: var(--dealta-muted);
+  padding: 0.2rem 0.5rem;
+  letter-spacing: 0.05em;
+  transition: background var(--transition-md), border-color var(--transition-md), color var(--transition-md);
+}
+
+.size-chip:hover, .size-chip.active {
+  background: var(--dealta-gold);
+  border-color: var(--dealta-gold);
+  color: var(--dealta-black);
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--dealta-gold);
+  color: var(--dealta-black);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  border: 2px solid var(--dealta-gold);
+  cursor: pointer;
+  transition: background var(--transition-md), color var(--transition-md), transform var(--transition-md), box-shadow var(--transition-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--dealta-black);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-md);
+  z-index: 0;
+}
+
+.btn-primary:hover::before {
+  transform: scaleX(1);
+}
+
+.btn-primary span, .btn-primary svg {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-primary:hover {
+  color: var(--dealta-gold);
+  box-shadow: 0 8px 24px rgba(212, 168, 75, 0.35);
+}
+
+.btn-primary:active { transform: scale(0.98); }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--dealta-white);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  border: 2px solid rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: all var(--transition-md);
+}
+
+.btn-outline:hover {
+  border-color: var(--dealta-gold);
+  color: var(--dealta-gold);
+}
+
+/* ============================================================
+   SECTION TITLES
+   ============================================================ */
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--dealta-text);
+  text-align: center;
+  position: relative;
+  padding-bottom: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 2px;
+  background: var(--dealta-gold);
+}
+
+/* ============================================================
+   CART SIDEBAR
+   ============================================================ */
+
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 200;
+  width: 100%;
+  max-width: 420px;
+  background: var(--dealta-white);
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 60px rgba(0,0,0,0.15);
+  animation: slideInRight 0.35s var(--ease-luxury) both;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 199;
+  animation: fadeIn 0.3s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ============================================================
+   HERO SECTION ANIMATIONS
+   ============================================================ */
+
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-animate {
+  animation: heroFadeUp 0.8s var(--ease-luxury) both;
+}
+
+.hero-animate-delay-1 { animation-delay: 0.1s; }
+.hero-animate-delay-2 { animation-delay: 0.25s; }
+.hero-animate-delay-3 { animation-delay: 0.45s; }
+
+/* ============================================================
+   UTILITY CLASSES
+   ============================================================ */
+
+.gold-text     { color: var(--dealta-gold) !important; }
+.bg-gold       { background-color: var(--dealta-gold) !important; }
+.bg-dealta-black { background-color: var(--dealta-black) !important; }
+.bg-dealta-off-white { background-color: var(--dealta-off-white) !important; }
+.bg-dealta-gold-faded { background-color: var(--dealta-gold-faded) !important; }
+.border-gold   { border-color: var(--dealta-gold) !important; }
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* ============================================================
+   FORM INPUTS — Premium styling
+   ============================================================ */
+
+.input-field {
+  width: 100%;
+  border: 1px solid var(--dealta-border);
+  background: var(--dealta-white);
+  color: var(--dealta-text);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  padding: 0.75rem 1rem;
+  outline: none;
+  transition: border-color var(--transition-md), box-shadow var(--transition-md);
+}
+
+.input-field:focus {
+  border-color: var(--dealta-gold);
+  box-shadow: 0 0 0 3px var(--dealta-gold-faded);
+}
+
+/* ============================================================
+   WHOLESALE BADGE — prominent brand indicator
+   ============================================================ */
+
+.wholesale-badge {
+  display: inline-block;
+  background: var(--dealta-gold);
+  color: var(--dealta-black);
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.85rem;
+}
+
+/* ============================================================
+   CUSTOM SCROLLBAR UTILITY
+   ============================================================ */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--dealta-gold);
+  border-radius: 2px;
+}

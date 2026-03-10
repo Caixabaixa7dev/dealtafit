@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Macacão Julia Compressão Chocolate",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6904ce49a89f4/c4b9b10490fbcca69cefdc64ba98f938-6904ce87c4d09_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Natalia Compressão Cobalto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/692096dabec94/749a48761f92de13465254f14c779328-6920971a30443_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Suzana Compressão Azul Jeans",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6871205eb84f9/95c7bca47b5597f637bfe7509c17638c-68712069e71bb_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Suplex Raquel Amêndoa",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6929ca3bb98a0/2b5319b96fa03e82032e26bd4a436219-6929ca710fc97_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Granulado Aisha Areia",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68f265914bc97/df03ba9f33e3d81d305162da2827797d-68f265da1901a_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Top Joy Suplex Avulso Preto",
+    "price": "R$39,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/685575b40affc/462d32a6a93d3070877828270a0a77c0-685575d7bd9d4_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Suzana Compressão Cinamon",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68712065bcdbc/ac95e9c617b823110c8f9351f1d7705e-6871207a05b47_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Eva Compressão Preto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68d6bd6692ab0/3e712bbe56d0cf5b68b5656004076a8a-68d6bda683490_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Top Joy Suplex Avulso Inox",
+    "price": "R$39,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/69206119f1392/0f905abbdcaff3ea7c88b19f7863dec6-69206135adf63_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Thainá Cirrê Conhaque",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/693c123387511/dalu-fitness_11dez_foto-11-693c1936127db_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Suzana Compressão Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68557665aa09b/03a61013b74de1ba3d4fbf4445abc6e3-685576a73c9cf_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Julia Compressão Chocolate",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6904ce475e43b/c3113f6aed5025d3ad499fd0f4f415a8-6904ce85e7cf1_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Natalia Compressão Gengibre + Preto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68dfd628c25f3/d5cd374221e716fb5c528f65193ed544-68dfd67483f79_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Suzana Compressão Framboesa",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68a88f72344e6/e60280fcd8845c97f8939b910f5e77a3-68a88fa02b33e_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Short Joy Suplex Avulso Preto",
+    "price": "R$49,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/685574e5e0706/3d7b639ae57ce41972a2736df1154ae7-68557525325a8_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Suzana Compressão Azul Jeans",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68fb9d13cdef5/9589204e6d1312cb65ba0c688ea7976f-68fb9d36ec474_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Julia Compressão Preto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68b1ea8b82989/dalufitness_08agosto_foto-241-68b1eb7355303_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Top Joy Suplex Avulso Goiaba",
+    "price": "R$39,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/693c11d9bc9ba/dalu-fitness_11dez_foto-268-693c14e799fdb_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Natalia Compressão Cobalto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6920984cdc1a1/530223dd146237d40e4a42a9e8dd6d45-69209887c1ff9_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Thainá Cirrê Conhaque",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/693c1231542c5/dalu-fitness_11dez_foto-19-693c19292b094_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Suzana Compressão Preto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6855766fe6279/75439a5e14084db729c811b3c8061a13-685576b72d391_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Granulado Aisha Terracota",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/693c121dc6456/dalu-fitness_11dez_foto-298-693c1787dd2e2_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Flora Cirrê Ametista + Lilás",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6920988da8cf0/5052ae9640b70d906ae3adf3cbdad0af-692098cdca528_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Granulado Aisha Verde Oliva",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68f2658f4ec37/5d1f08325a680dfe1646dc6878e15503-68f265d786dc4_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Natalia Compressão Gengibre + Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68dfd5e8630d3/a5784544828e02e0ea6bfa5878a6785b-68dfd601d0ca0_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Natalia Compressão Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68b9e223e7426/bcd315e33e04d79182797ef87e484ac7-68bae1e7bb6b2_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Suzana Compressão Mocca",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68712063a32e4/1bacf5cd64f104902bddd08c095a6e93-68712076d573a_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Julia Compressão Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68a9d5780f221/ed521682310f3226741e48bbf0498ecc-68a9d598517f0_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Suzana Compressão Mocca",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68dfd5ee86be2/ffb404d534523b96e864c315d57ee8c2-68dfd609778fe_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macaquinho Eva Compressão Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68d6bc0f5988f/7349790cb1c19e9e046680797a4ad8df-68d6bc4eba7fd_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Top Joy Suplex Avulso Caqui",
+    "price": "R$39,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67af6d9bb44fb/92e5ef05d1ac0cc9d4a38c5ac24ca6f5-67af6dce70041_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Básico Pilar Tutti Frutti + Preto",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/693c1352a1f77/4a0e19d98c5c5d210e0f0e41c6272252-693c13874ab2a_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Macacão Natalia Compressão Preto",
+    "price": "R$95,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68b9e221cdf88/845c567dd04d5dcda1885cb6ff9ad0f1-68bae1e340ebf_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Curto + Top Ana Compressão Mocca",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ed71314bdf8/a237c2007648af70b5c3208639cbb848-69132fd37aa08_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Curto + Top Ana Compressão Jacarandá",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ec34fa46e57/4080e8f6b41317d97421471e2b58e7c8-67f01e66885df_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Lara Compressão Rose Escuro",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b89369aadb/3fe09a7726d39c04d184ecb9da46bfcb-682f35e409fe4_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Ray Compressão Van Gogh",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b8e43ecadf/2c4fb988308f92838e25747c6b4fa46e-682b8e83817ed_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Gabi Compressão Verde Musgo",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ed7a0182a82/e43fe77a7cecc8676fdb8312532263dc-67ed7a3b22886_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Curto + Top Ana Compressão Expresso",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ed70b48d249/08612ff03c42ebb19f1f54f441b86d0f-67f017dbcc817_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Gabi Compressão Vermelho",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ee9fcc0dc3c/c52a4456216e58b28949e220fbc90758-67f12703151f4_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Gabi Compressão Marsala",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ed70ac53201/d92a792b2077e882b82a30224850c8f3-67ed70e226244_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Básico + Top Ana Compressão Champagne",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/66fbf77fda909/e55091bb85db2bc4f054e8bc30253013-670016ab722d5_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Isa Compressão Grena",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6824dd63b92a8/6f5a24a56bc4e6ddd7e06208457950b5-6827605747eeb_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Estrela Compressão Malva",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682c75d8c393c/2010a8a3502436dbc2252561ea84d3c5-682c76153b053_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Ray Compressão Malva",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ec34ea37cb2/34976b9f375d7654f270e9a38acb324b-67ec352b41076_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Curto + Top Ana Compressão Van Gogh",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ec433695cf7/89556920ecc71d8523cb1e8e03b5b8cb-67f0229dec956_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Curto + Top Ana Compressão Ameixa",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682cc9832b216/f5707dc1f292df43cd7a9ab00590942f-682f32d769ebc_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Estrela Compressão Citrino",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b975987526/72498ac7635b9b0609abea343a7d171c-682f3ecbb5cd6_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Estrela Compressão Ameixa",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682cc9878e826/2a33482c6260d9fc3078ce0adb1d5466-682cc9c258dd3_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Estrela Compressão Malva",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682c75d68a7d6/62d8d0e179ea6300b9dbcdd61acb3369-682f34fd094c6_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Bermuda Plus + Top Ray Compressão Verde Petróleo",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ec34f62d478/d3d5f09701535e46c6ccea1f2259a165-67ec353c8ac4b_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Ana Compressão Van Gogh",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b8e4214c94/09e269e74e9958b096c01eed506a096b-6839c21f1748b_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Estrela Compressão Gloss",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682cc97fc0a88/9e34985226277ae51a629974a22cd385-682f347b6d920_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Short Empina + Top Isa Compressão Blueberry",
+    "price": "R$65,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67ec350300e78/fc2dbcb0b4dfc274d09efd4495060d04-67f016abec5a7_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Ana Compressão Van Gogh",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b89c81abb3/511f3293406fef6ed2c6e73ac13f205c-682b89cee42c7_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Plus + Top Ray Compressão Red Velvet",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68375bd7efddb/c7e86e8d1f9889cdb1236b0c727f812a-68375c143acf7_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Ana Compressão Night",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/6826511146228/eaa611dd9cb999173a586ec062f07dfa-6826512c3465e_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Lara Compressão Outono",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/677e819707362/25ee117cb92da1efe06b4eb30e67b96b-688d05d0d3377_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Plus + Top Ray Compressão Expresso",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68375bd205e12/1aa6351de14f4167118f4f995cadf1c4-68375c0f24f59_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Isa Compressão Seda",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67eef4f6b770c/4e387c47a4a6baa24f84fb772c9e69a5-67f01b25a8996_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Estrela Compressão Doce de Leite",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/677832ca75519/d5ba2869e75ba920fea4465f6ac028e7-6883b6769d413_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Plus + Top Ray Compressão Van Gogh",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/682b8e456c6bd/05df2cdeef84d03a5464f9b000dc6a6d-682b8e846c16b_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica Plus + Top Gabi Compressão Red Velvet",
+    "price": "R$85,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/67800182c80c8/1ca4790a84c948c9de5cfea1809eaf52-67800194eafec_mini.jpeg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Empina + Top Estrela Compressão Noite",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68375bce7f113/0971139eac86dda0f0572b5d8318e037-6856a2906a390_mini.jpg",
+    "link": ""
+  },
+  {
+    "name": "Conjunto Legging Básica + Top Ana Compressão Marsala",
+    "price": "R$75,00",
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/fcb70b4746b4fb88a2615c4f27b9b43d/produtos/68375d8ac4e7f/b53ae5c25371a94f2a0438eebf7e4c11-68375db37f1e2_mini.jpg",
+    "link": ""
+  }
+]
